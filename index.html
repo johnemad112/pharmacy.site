@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>صيدلية لطفي</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
@@ -13,13 +14,14 @@
     <nav>
         <a href="#about">من نحن</a>
         <a href="#services">خدماتنا</a>
+        <a href="#products">منتجاتنا</a>
         <a href="#contact">اتصل بنا</a>
     </nav>
 </header>
 
 <section id="about">
     <h2>من نحن</h2>
-    <p>صيدلية لطفي تقدم أفضل الأدوية والخدمات الطبية منذ عام 2000، مع التزام كامل بصحتكم وعافيتكم.</p>
+    <p>صيدلية لطفي تقدم أفضل الأدوية والخدمات الطبية ، مع التزام كامل بصحتكم وعافيتكم.</p>
 </section>
 
 <section id="services">
@@ -31,15 +33,51 @@
     </ul>
 </section>
 
+<section id="products">
+    <h2>منتجاتنا</h2>
+    <div class="filter-buttons">
+        <button onclick="filterProducts('all')">الكل</button>
+        <button onclick="filterProducts('medicine')">أدوية</button>
+        <button onclick="filterProducts('vitamins')">فيتامينات</button>
+        <button onclick="filterProducts('devices')">أجهزة طبية</button>
+    </div>
+    <div class="product-grid">
+        <div class="product medicine">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400" alt="دواء مسكن">
+            <h3>دواء مسكن</h3>
+            <p>السعر: 50 جنيه</p>
+            <a class="buy-btn" href="https://wa.me/201211630677?text=أرغب%20في%20شراء%20دواء%20مسكن" target="_blank">اطلب الآن</a>
+        </div>
+        <div class="product vitamins">
+            <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=400" alt="فيتامين C">
+            <h3>فيتامين C</h3>
+            <p>السعر: 80 جنيه</p>
+            <a class="buy-btn" href="https://wa.me/201211630677?text=أرغب%20في%20شراء%20فيتامين%20C" target="_blank">اطلب الآن</a>
+        </div>
+        <div class="product devices">
+            <img src="https://images.unsplash.com/photo-1588776814546-2f9f4b4b2ff6?w=400" alt="جهاز قياس ضغط">
+            <h3>جهاز قياس ضغط</h3>
+            <p>السعر: 520 جنيه</p>
+            <a class="buy-btn" href="https://wa.me/201211630677?text=أرغب%20في%20شراء%20جهاز%20قياس%20ضغط" target="_blank">اطلب الآن</a>
+        </div>
+        <div class="product devices">
+            <img src="https://images.unsplash.com/photo-1588774069270-3a9a6aefc7e5?w=400" alt="ميزان حرارة">
+            <h3>ميزان حرارة</h3>
+            <p>السعر: 100جنيه</p>
+            <a class="buy-btn" href="https://wa.me/201211630677?text=أرغب%20في%20شراء%20ميزان%20حرارة" target="_blank">اطلب الآن</a>
+        </div>
+    </div>
+</section>
+
 <section id="contact">
     <h2>اتصل بنا</h2>
-    <p>📍 العنوان:شارع شبرا مصر امام بجوار التوحيد والنور</p>
+    <p>📍 العنوان: شارع شبرا بجوار التوحيد والنور، شبرا مصر</p>
     <p>📞 الهاتف: 01211630677</p>
     <p>📧 البريد: info@pharmacy.com</p>
 </section>
 
 <footer>
-    <p>© 2025 جميع الحقوق محفوظة - صيدلية د جون لطفي</p>
+    <p>© 2025 جميع الحقوق محفوظة - صيدلية لطفي</p>
 </footer>
 
 </body>
